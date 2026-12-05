@@ -1,1 +1,1 @@
-# Jogo_adivinha-o
+# Jogo_adivinhação
